@@ -1,0 +1,15 @@
+Candidates 50; eligible (saved labels and score) 50; sample 10 (3 with saved score > 0), seed 42
+--- verification (07_verifier.py) ---
+input_rows: 400 (rows in data/derived/sample_400_gaussian_dates.parquet)
+candidates: 50 (kept because listed in annotazioni_manuali_50.csv)
+classified: 50 (candidates with an error-free record in data/derived/classifications/annotazioni_manuali_50/labels.jsonl)
+rated: 50 (candidates with a valid 0-3 score)
+ranked: 50 (rows in ranking_full.csv)
+top_k: 6 (top_k=6 (returned min(top_k, rated) = 6))
+baseline_ranked: 50 (rows in data/derived/rankings/brief_328f7e8197/baseline_tfidf/ranking_full.csv)
+Verdict: pass_with_warnings. Issues by severity: {'warning': 7, 'review': 12}
+   12  review:ranker:label_text_conflict
+    5  warning:classifier:evidence_not_in_text
+    2  warning:input:schema_vs_readme
+Details: data/derived/rankings/brief_328f7e8197/ai_ranker_rubric_v3/evaluation/verification/issues.csv; summary: data/derived/rankings/brief_328f7e8197/ai_ranker_rubric_v3/evaluation/verification/summary.json
+Report: data/derived/rankings/brief_328f7e8197/ai_ranker_rubric_v3/evaluation/report.md

@@ -1,0 +1,19 @@
+{
+  "finished": "2026-12-06T17:22:43+00:00",
+  "status": "ok",
+  "counts": {
+    "received": 6,
+    "excluded": 4,
+    "processed": 2,
+    "failed": 0
+  },
+  "text_chars": 4000,
+  "model": "gemma4:12b",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "prompt_sha256": "20ac9d03f1551fbd277bf8281f3bd8da0b5b973c27fb56bfbc9bfd65070fe515"
+}

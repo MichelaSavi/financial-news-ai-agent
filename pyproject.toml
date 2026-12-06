@@ -1,0 +1,22 @@
+[project]
+name = "my-analysis"
+version = "0.1.0"
+description = "News-analysis agent: classify, rank, verify, extract and summarise news articles for a brief"
+readme = "README.md"
+authors = [
+    { name = "diamant", email = "358199373+MichelaSavi@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+]
+
+[project.scripts]
+my-analysis = "my_analysis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"

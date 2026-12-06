@@ -1,0 +1,61 @@
+{
+  "brief_id": "brief_04096a00ee",
+  "brief": "Fiscal and monetary policy of Central and Eastern European economies",
+  "rubric": "v3",
+  "fingerprint": "4da233b382525e12f167cdc824288d047437beb08b8e78ee2cbaa8a3241f7777",
+  "model": "gemma4:12b",
+  "api": "ollama",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "interpretation": {
+    "information_need": "The brief requires an analysis of the fiscal and monetary policy measures implemented by economies in Central and Eastern Europe.",
+    "time_frame": "",
+    "mandatory_constraints": [
+      {
+        "id": "C1",
+        "role": "constraint",
+        "description": "Geographic focus on Central and Eastern Europe.",
+        "brief_quote": "Central and Eastern European economies",
+        "quote_verified": true,
+        "categories": [
+          "europe"
+        ]
+      }
+    ],
+    "central_priorities": [
+      {
+        "id": "P1",
+        "role": "priority",
+        "description": "Monetary policy actions and decisions.",
+        "brief_quote": "monetary policy",
+        "quote_verified": true,
+        "categories": [
+          "policy.monetary"
+        ]
+      },
+      {
+        "id": "P2",
+        "role": "priority",
+        "description": "Fiscal policy actions and decisions.",
+        "brief_quote": "Fiscal... policy",
+        "quote_verified": true,
+        "categories": [
+          "policy.fiscal"
+        ]
+      }
+    ],
+    "preferred_aspects": [],
+    "problems": []
+  },
+  "raw_output": "{\n  \"information_need\": \"The brief requires an analysis of the fiscal and monetary policy measures implemented by economies in Central and Eastern Europe.\",\n  \"time_frame\": \"\",\n  \"mandatory_constraints\": [\n    {\n      \"description\": \"Geographic focus on Central and Eastern Europe.\",\n      \"brief_quote\": \"Central and Eastern European economies\",\n      \"categories\": [\n        \"europe\"\n      ]\n    }\n  ],\n  \"central_priorities\": [\n    {\n      \"description\": \"Monetary policy actions and decisions.\",\n      \"brief_quote\": \"monetary policy\",\n      \"categories\": [\n        \"policy.monetary\"\n      ]\n    },\n    {\n      \"description\": \"Fiscal policy actions and decisions.\",\n      \"brief_quote\": \"Fiscal... policy\",\n      \"categories\": [\n        \"policy.fiscal\"\n      ]\n    }\n  ],\n  \"preferred_aspects\": []\n}",
+  "usage": {
+    "prompt_tokens": 3229,
+    "completion_tokens": 216,
+    "model_reported": "gemma4:12b"
+  },
+  "created": "2026-12-06T16:32:07+00:00"
+}

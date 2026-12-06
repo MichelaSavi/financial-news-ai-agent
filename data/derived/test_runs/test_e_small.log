@@ -1,0 +1,123 @@
+Run test_e_small: dataset /root/my-analysis/data/derived/test_datasets/bloomberg_small_40.parquet, brief /root/my-analysis/data/derived/test_datasets/briefs/cee_first_week_sep_2012.txt
+
+=== 1 schema check and cleaning ===
+Loaded 40 rows, 5 columns from /root/my-analysis/data/derived/test_datasets/bloomberg_small_40.parquet
+Columns match data/README.md: Headline (string), Journalists (list<string>), Date (timestamp[ns]), Link (string), Article (string)
+Dropped 0 rows with a duplicated Link (kept the earliest Date, first in file on ties): 40 rows left
+Wrote 40 rows to /root/my-analysis/data/derived/test_runs/work/test_e_small/clean.parquet
+[OK     ] 1 schema check and cleaning: exit code 0
+[OK     ] 2 period of the brief: 2012-09-01 to 2012-09-07 (from: "the first week of September 2012")
+Kept 40 of 40 articles dated within 2012-09-01 to 2012-09-07 (reason: brief period)
+[OK     ] 3 candidates and time estimate: 40 candidates; full pipeline on 40; estimated 36 min (limit 2.0 h)
+[SKIPPED] 4 headline screening: 40 candidates <= 60: all analysed
+
+=== 5a classification ===
+Loaded 40 articles from /root/my-analysis/data/derived/test_runs/work/test_e_small/candidates.parquet
+Kept 40 articles listed in /root/my-analysis/data/derived/test_runs/work/test_e_small/candidate_links.csv (40 links in the file)
+Skipped 0 articles already labelled in /root/my-analysis/data/derived/test_runs/work/test_e_small/classification/labels.jsonl: 40 to do
+25/40 done, 14.8 s/article, about 0.1 h left (errors 0, with invalid labels 0)
+40/40 done, 14.5 s/article, about 0.0 h left (errors 0, with invalid labels 0)
+Run finished: 40 labelled, 0 errors, 0 with invalid labels removed, 0 with rule fixes, 0 calls with a possibly truncated prompt, 3 with unverified evidence. Output: /root/my-analysis/data/derived/test_runs/work/test_e_small/classification
+[OK     ] 5a classification: exit code 0
+
+=== 5b AI ranking (rubric v3) ===
+Loaded 40 articles from /root/my-analysis/data/derived/test_runs/work/test_e_small/candidates.parquet
+Kept 40 articles listed in /root/my-analysis/data/derived/test_runs/work/test_e_small/candidate_links.csv
+Saved classifications found for 40 of 40 articles in /root/my-analysis/data/derived/test_runs/work/test_e_small/classification/labels.jsonl (the others are rated on their text only)
+mandatory_constraints: C1 Geographic focus on Central and Eastern European economies. ['europe']; C2 Specific time period of the first week of September 2012. []
+central_priorities: P1 Monetary policy actions and communications. ['policy.monetary']; P2 Fiscal policy actions and measures. ['policy.fiscal']
+preferred_aspects: (none)
+Skipped 0 articles already rated: 40 to rate
+10/40 rated, 14.9 s/article, about 7 min left (failed 0)
+20/40 rated, 14.8 s/article, about 5 min left (failed 0)
+30/40 rated, 14.9 s/article, about 2 min left (failed 0)
+40/40 rated, 15.0 s/article, about 0 min left (failed 0)
+Ranked 40 articles (40 rated, 0 failed). unverified_evidence: 0, inconsistent_scores: 6, with_label_text_conflicts: 4, rationale_without_requirement_id: 0. Top 6 -> /root/my-analysis/data/derived/test_runs/work/test_e_small/ranking/top_k.csv; full -> /root/my-analysis/data/derived/test_runs/work/test_e_small/ranking/ranking_full.csv
+ rank  score                                                        headline
+    1      3 Continental Asks Slovakia for Tax Breaks Amid Factory Expansion
+    2      1    Bernanke Defends Bond Purchases in Signal of More Fed Easing
+    3      1            California Bid to End Business Tax Break Falls Short
+    4      1                Lira Pierces 100-day Moving Average Against Euro
+    5      1   Portuguese MP Says Troika Indicated ‘Flexibility’ on Aid Plan
+    6      1 ECB Will Still Cut Rates to Boost Economy, Money Markets Signal
+[OK     ] 5b AI ranking (rubric v3): exit code 0
+
+=== 5c TF-IDF baseline ===
+Loaded 40 articles from /root/my-analysis/data/derived/test_runs/work/test_e_small/candidates.parquet
+Kept 40 articles listed in /root/my-analysis/data/derived/test_runs/work/test_e_small/candidate_links.csv
+Ranked 40 articles; 25 share no term with the brief. Top 6 -> /root/my-analysis/data/derived/test_runs/work/test_e_small/baseline/top_k.csv
+ rank  similarity                                                        headline
+    1    0.126713 ECB Will Still Cut Rates to Boost Economy, Money Markets Signal
+    2    0.112666                                    Obama’s Underwhelming Speech
+    3    0.100708         Korean Won Gains on Fitch Upgrade, ECB Plan; Bonds Fall
+    4    0.096945   Portuguese MP Says Troika Indicated ‘Flexibility’ on Aid Plan
+    5    0.087547    Bernanke Defends Bond Purchases in Signal of More Fed Easing
+    6    0.085436                Lira Pierces 100-day Moving Average Against Euro
+[OK     ] 5c TF-IDF baseline: exit code 0
+
+=== 6 evaluation and verification ===
+Candidates 40; eligible (saved labels and score) 40; sample 10 (5 with saved score > 0), seed 42
+--- verification (07_verifier.py) ---
+input_rows: 40 (rows in /root/my-analysis/data/derived/test_runs/work/test_e_small/candidates.parquet)
+candidates: 40 (kept because listed in /root/my-analysis/data/derived/test_runs/work/test_e_small/candidate_links.csv)
+classified: 40 (candidates with an error-free record in /root/my-analysis/data/derived/test_runs/work/test_e_small/classification/labels.jsonl)
+rated: 40 (candidates with a valid 0-3 score)
+ranked: 40 (rows in ranking_full.csv)
+top_k: 6 (top_k=6 (returned min(top_k, rated) = 6))
+baseline_ranked: 40 (rows in /root/my-analysis/data/derived/test_runs/work/test_e_small/baseline/ranking_full.csv)
+Verdict: pass_with_warnings. Issues by severity: {'warning': 4, 'review': 11}
+    4  review:ranker:label_text_conflict
+    1  review:ranker:rationale_status_mismatch
+    6  review:ranker:score_vs_rule
+    4  warning:classifier:evidence_not_in_text
+Details: /root/my-analysis/data/derived/test_runs/work/test_e_small/evaluation/verification/issues.csv; summary: /root/my-analysis/data/derived/test_runs/work/test_e_small/evaluation/verification/summary.json
+Report: /root/my-analysis/data/derived/test_runs/work/test_e_small/evaluation/report.md
+[OK     ] 6 evaluation and verification: exit code 0
+
+=== 7a extraction and Top-6 report ===
+Received 6 Top-6 articles; excluded 0 (score 0 or failed rating, not replaced); 6 to extract
+Context for this run: num_ctx 8192 (longest selected article needs about 4832 tokens; base 8192, maximum 32768)
+  rank 1: 694/694 chars in 1 part(s); 6 items, 0 unverified quotes, 0 problems
+  rank 2: 9498/9498 chars in 1 part(s); 9 items, 0 unverified quotes, 3 problems
+  rank 3: 1875/1875 chars in 1 part(s); 7 items, 1 unverified quotes, 2 problems
+  rank 4: 1156/1156 chars in 1 part(s); 9 items, 0 unverified quotes, 1 problems
+  rank 5: 2621/2621 chars in 1 part(s); 9 items, 0 unverified quotes, 4 problems
+  rank 6: 2225/2225 chars in 1 part(s); 7 items, 0 unverified quotes, 1 problems
+Wrote /root/my-analysis/data/derived/test_runs/work/test_e_small/extraction/extraction.json and /root/my-analysis/data/derived/test_runs/work/test_e_small/extraction/top6_report.md
+[OK     ] 7a extraction and Top-6 report: exit code 0
+
+=== 7b newsletter ===
+Top 6: 6; excluded by the Extractor: 0; extracted: 6; used in the newsletter: 6
+Newsletter: 6 sections, 2 flagged sentences, problems: none -> /root/my-analysis/data/derived/test_runs/work/test_e_small/newsletter/newsletter.md
+[OK     ] 7b newsletter: exit code 0
+
+========================================================================
+RUN COMPLETED: all steps finished
+  ok       1 schema check and cleaning        0 s  exit code 0
+  ok       2 period of the brief              6 s  2012-09-01 to 2012-09-07 (from: "the first week of September 2012")
+  ok       3 candidates and time estimate       0 s  40 candidates; full pipeline on 40; estimated 36 min (limit 2.0 h)
+  skipped  4 headline screening               0 s  40 candidates <= 60: all analysed
+  ok       5a classification                582 s  exit code 0
+  ok       5b AI ranking (rubric v3)        637 s  exit code 0
+  ok       5c TF-IDF baseline                 0 s  exit code 0
+  ok       6 evaluation and verification     320 s  exit code 0
+  ok       7a extraction and Top-6 report     260 s  exit code 0
+  ok       7b newsletter                     96 s  exit code 0
+  dataset_rows: 40 (0 duplicates removed), 2012-09-01 to 2012-09-07
+  period: 2012-09-01 to 2012-09-07 (from: "the first week of September 2012")
+  candidates_in_period: 40
+  candidates_analysed: 40
+  scored_above_0: 6
+  top6_extracted: 6 of 6 (excluded with score 0: 0)
+  newsletter_sections: 6
+  Results: /root/my-analysis/data/derived/test_runs/results/test_e_small
+    - baseline_top6.csv
+    - brief.txt
+    - dataset_profile.json
+    - evaluation.md
+    - newsletter.md
+    - run_manifest.json
+    - top6_report.md
+    - verification.md
+  Intermediate data and model-call logs: /root/my-analysis/data/derived/test_runs/work/test_e_small
+  Total time: 31.7 min

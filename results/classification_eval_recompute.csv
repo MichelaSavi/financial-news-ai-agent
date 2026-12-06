@@ -1,0 +1,4 @@
+quantity,own_code,scikit_learn,match
+topics micro F1 (primary),0.613,0.613,True
+scope Cohen kappa,0.708,0.708,True
+scope accuracy,0.86,0.86,True

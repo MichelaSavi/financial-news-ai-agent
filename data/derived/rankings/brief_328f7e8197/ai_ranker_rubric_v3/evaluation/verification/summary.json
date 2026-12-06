@@ -1,0 +1,43 @@
+{
+  "verified_at": "2026-12-06T17:00:25+00:00",
+  "verdict": "pass_with_warnings",
+  "counts": {
+    "input_rows": {
+      "n": 400,
+      "reason": "rows in data/derived/sample_400_gaussian_dates.parquet"
+    },
+    "candidates": {
+      "n": 50,
+      "reason": "kept because listed in annotazioni_manuali_50.csv"
+    },
+    "classified": {
+      "n": 50,
+      "reason": "candidates with an error-free record in data/derived/classifications/annotazioni_manuali_50/labels.jsonl"
+    },
+    "rated": {
+      "n": 50,
+      "reason": "candidates with a valid 0-3 score"
+    },
+    "ranked": {
+      "n": 50,
+      "reason": "rows in ranking_full.csv"
+    },
+    "top_k": {
+      "n": 6,
+      "reason": "top_k=6 (returned min(top_k, rated) = 6)"
+    },
+    "baseline_ranked": {
+      "n": 50,
+      "reason": "rows in data/derived/rankings/brief_328f7e8197/baseline_tfidf/ranking_full.csv"
+    }
+  },
+  "issues_by_severity": {
+    "warning": 7,
+    "review": 12
+  },
+  "issues_by_check": {
+    "review:ranker:label_text_conflict": 12,
+    "warning:classifier:evidence_not_in_text": 5,
+    "warning:input:schema_vs_readme": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "file": "/root/my-analysis/data/derived/test_datasets/bloomberg_2012_09.parquet",
+  "rows": 9016,
+  "rows_after_duplicate_removal": 9016,
+  "duplicates_removed": 0,
+  "date_min": "2012-09-01 00:00:52",
+  "date_max": "2012-09-30 23:24:28",
+  "empty_texts": 0,
+  "text_length_chars": {
+    "median": 2360,
+    "max": 46509
+  }
+}

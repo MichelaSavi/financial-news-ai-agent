@@ -1,0 +1,27 @@
+{
+  "finished": "2026-12-06T20:43:04+00:00",
+  "status": "ok",
+  "counts": {
+    "received": 6,
+    "excluded": 0,
+    "processed": 6,
+    "failed": 0
+  },
+  "max_chars": null,
+  "num_ctx": {
+    "base": 8192,
+    "max": 32768,
+    "needed_tokens_longest": 4832,
+    "used": 8192,
+    "chars_per_token_estimate": 4.0,
+    "output_reserve_tokens": 2048
+  },
+  "model": "gemma4:12b",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "prompt_sha256": "20ac9d03f1551fbd277bf8281f3bd8da0b5b973c27fb56bfbc9bfd65070fe515"
+}

@@ -1,0 +1,17 @@
+Run test_f_week: dataset /root/my-analysis/data/derived/test_datasets/bloomberg_2012_09.parquet, brief /root/my-analysis/data/derived/test_datasets/briefs/cee_first_week_sep_2012.txt
+
+=== 1 schema check and cleaning ===
+Loaded 9016 rows, 5 columns from /root/my-analysis/data/derived/test_datasets/bloomberg_2012_09.parquet
+Columns match data/README.md: Headline (string), Journalists (list<string>), Date (timestamp[ns]), Link (string), Article (string)
+Dropped 0 rows with a duplicated Link (kept the earliest Date, first in file on ties): 9016 rows left
+Wrote 9016 rows to /root/my-analysis/data/derived/test_runs/work/test_f_week/clean.parquet
+[OK     ] 1 schema check and cleaning: exit code 0
+[OK     ] 2 period of the brief: 2012-09-01 to 2012-09-07 (from: "the first week of September 2012")
+Kept 2141 of 9016 articles dated within 2012-09-01 to 2012-09-07 (reason: brief period)
+[OK     ] 3 candidates and time estimate: 2141 candidates; screening 54 calls, then full pipeline on 60; estimated 73 min (limit 2.0 h)
+
+=== 4 headline screening ===
+Screening 2141 candidate headlines (batches of 40) to keep at most 60
+  400/2141 headlines screened, 25.8 s/call
+  800/2141 headlines screened, 25.8 s/call
+  1200/2141 headlines screened, 25.8 s/call

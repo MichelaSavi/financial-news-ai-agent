@@ -1,0 +1,8 @@
+Loaded 312360 articles from data/derived/training_clean.parquet
+Random sample of 100 articles (seed 42)
+Skipped 0 articles already labelled in data/derived/classifications/training_clean_sample100_v2/labels.jsonl: 100 to do
+25/100 done, 10.2 s/article, about 0.2 h left (errors 0, with invalid labels 0)
+50/100 done, 8.9 s/article, about 0.1 h left (errors 0, with invalid labels 0)
+75/100 done, 8.5 s/article, about 0.1 h left (errors 0, with invalid labels 0)
+100/100 done, 8.4 s/article, about 0.0 h left (errors 0, with invalid labels 0)
+Run finished: 100 labelled, 0 errors, 0 with invalid labels removed, 0 with rule fixes, 0 calls with a possibly truncated prompt. Output: data/derived/classifications/training_clean_sample100_v2

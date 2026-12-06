@@ -1,0 +1,5 @@
+severity,component,check,article_id,detail
+warning,input,schema_vs_readme,,extra column not in data/README.md: raw_row_index
+warning,input,schema_vs_readme,,extra column not in data/README.md: inclusion_prob
+warning,classifier,evidence_not_in_text,http://www.bloomberg.com/news/2009-02-01/you-are-a-leader-really-.html,financial_scope=out_of_scope: 'management and career advice'
+warning,classifier,evidence_not_in_text,http://www.bloomberg.com/news/2010-07-25/bmw-daimler-lufthansa-volkswagen-may-be-active-german-equity-preview.html,"sectors=consumer.autos: 'BMW, Daimler, Volkswagen'"

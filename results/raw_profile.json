@@ -1,0 +1,132 @@
+{
+  "file": "data/raw/bloomberg_financial_data.parquet.gzip",
+  "file_bytes": 482000591,
+  "format": "Apache Parquet",
+  "created_by": "parquet-cpp-arrow version 16.1.0",
+  "compression": [
+    "GZIP"
+  ],
+  "num_rows": 446762,
+  "num_columns": 5,
+  "schema": {
+    "Headline": "string",
+    "Journalists": "list<element: string>",
+    "Date": "timestamp[ns]",
+    "Link": "string",
+    "Article": "string"
+  },
+  "nulls": {
+    "Headline": 0,
+    "Journalists": 0,
+    "Date": 0,
+    "Link": 0,
+    "Article": 0
+  },
+  "Headline": {
+    "min_chars": 0,
+    "approx_median_chars": 61.0,
+    "mean_chars": 61.1,
+    "max_chars": 171,
+    "empty_strings": 1,
+    "distinct": 436870
+  },
+  "Journalists": {
+    "list_length_counts": {
+      "0": 3774,
+      "1": 362820,
+      "2": 71777,
+      "3": 7997,
+      "4": 392,
+      "5": 2
+    },
+    "distinct_names": 5387,
+    "empty_string_names": 2731,
+    "top_10_names": [
+      [
+        "Janet Ong",
+        19237
+      ],
+      [
+        "Bloomberg News",
+        11892
+      ],
+      [
+        "",
+        2731
+      ],
+      [
+        "Shraddha Kothari",
+        2634
+      ],
+      [
+        "Erik Matuszewski",
+        2328
+      ],
+      [
+        "Bob Bensch",
+        2231
+      ],
+      [
+        "Wendy Soong",
+        2082
+      ],
+      [
+        "Michael Carone",
+        1926
+      ],
+      [
+        "Nancy Kercheval",
+        1815
+      ],
+      [
+        "Dan Baynes",
+        1565
+      ]
+    ]
+  },
+  "Date": {
+    "min": "2006-10-20 20:16:16",
+    "max": "2013-11-26 04:51:52",
+    "timezone_in_schema": null,
+    "rows_per_year": {
+      "2006": 93,
+      "2007": 504,
+      "2008": 230,
+      "2009": 257,
+      "2010": 59419,
+      "2011": 139688,
+      "2012": 140549,
+      "2013": 106022
+    },
+    "sorted_ascending": false,
+    "link_date_missing": 0,
+    "days_Date_minus_link_date": {
+      "equal_0": 408452,
+      "equal_1": 35503,
+      "greater_1": 2788,
+      "negative": 19,
+      "max": 1030
+    }
+  },
+  "Link": {
+    "min_chars": 47,
+    "approx_median_chars": 107.0,
+    "mean_chars": 107.2,
+    "max_chars": 148,
+    "empty_strings": 0,
+    "distinct": 446628,
+    "starts_with_bloomberg_news": 446762,
+    "ends_with_html": 446762,
+    "links_appearing_more_than_once": 134,
+    "extra_rows_from_duplicate_links": 134
+  },
+  "Article": {
+    "min_chars": 25,
+    "approx_median_chars": 2010.0,
+    "mean_chars": 2728.0,
+    "max_chars": 73941,
+    "empty_strings": 0,
+    "distinct": 442540,
+    "shorter_than_200_chars": 1924
+  }
+}

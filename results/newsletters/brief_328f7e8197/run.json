@@ -1,0 +1,23 @@
+{
+  "finished": "2026-12-06T19:13:57+00:00",
+  "status": "ok",
+  "counts": {
+    "top6": 6,
+    "excluded_by_extractor": 3,
+    "extracted": 3,
+    "used": 3,
+    "dropped": []
+  },
+  "flagged_sentences": 0,
+  "problems": [
+    "11 sentences had fact ids inside the text: moved to their fact lists"
+  ],
+  "model": "gemma4:12b",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "prompt_sha256": "40f3c3345a4d8f8905070484556e29f3a7fe5c732915fca81c4e9ab9a62da7af"
+}

@@ -1,0 +1,18 @@
+Loaded 400 articles from data/derived/sample_400_gaussian_dates.parquet
+Kept 50 articles listed in annotazioni_manuali_50.csv
+Saved classifications found for 50 of 50 articles in data/derived/classifications/annotazioni_manuali_50/labels.jsonl (the others are rated on their text only)
+Brief interpreted into 5 categories: topics=['corporate.earnings_and_guidance*', 'corporate.strategy_and_operations*', 'markets.equities']; geographies=['europe*']; sectors=['consumer.autos*'] (* = essential)
+Skipped 0 articles already rated: 50 to rate
+10/50 rated, 8.1 s/article, about 5 min left (failed 0)
+20/50 rated, 7.7 s/article, about 4 min left (failed 0)
+30/50 rated, 7.5 s/article, about 2 min left (failed 0)
+40/50 rated, 7.6 s/article, about 1 min left (failed 0)
+50/50 rated, 7.6 s/article, about 0 min left (failed 0)
+Ranked 50 articles (50 rated, 0 failed, 0 with unverified evidence). Top 6 -> data/derived/rankings/brief_328f7e8197/ai_ranker/top_k.csv; full -> data/derived/rankings/brief_328f7e8197/ai_ranker/ranking_full.csv
+ rank  score                                                                   headline
+    1      2                      Scania Chief Considers Plant in Russia as Orders Rise
+    2      2 Volkswagen Said to Shuffle Managers at Porsche, Bentley Brands Amid Merger
+    3      2   BMW, Daimler, Lufthansa, Volkswagen May Be Active: German Equity Preview
+    4      0                       European Stocks Decline for Sixth Week Amid Slowdown
+    5      0                         Western Union Net Rises 7.2% on India, China Sales
+    6      0                          Lockheed, Boeing Brains Fizzle in Humvee-Heir Bid

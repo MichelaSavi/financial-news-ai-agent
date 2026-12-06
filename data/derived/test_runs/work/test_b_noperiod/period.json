@@ -1,0 +1,6 @@
+{
+  "fingerprint": "6096b7bd9c05a77f4822aabddaad9a2081c88f968b6e3dc1fcf613243d90b8c8",
+  "period": null,
+  "error": "the brief contains no usable time indication (add a period, e.g. 'during the first week of September 2012')",
+  "raw_output": "{\n  \"has_period\": false,\n  \"start\": \"\",\n  \"end\": \"\",\n  \"quote\": \"\",\n  \"interpretation\": \"The brief provides a general topic without any specific time period.\"\n}"
+}

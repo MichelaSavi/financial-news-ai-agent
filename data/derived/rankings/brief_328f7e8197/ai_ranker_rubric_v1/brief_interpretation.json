@@ -1,0 +1,58 @@
+{
+  "brief_id": "brief_328f7e8197",
+  "brief": "Earnings, results and strategy of European car and truck makers",
+  "fingerprint": "159ca462ce7b642e55ac322f289457c66f9a94dda5f2cb7787efae11af8fb541",
+  "model": "gemma4:12b",
+  "api": "ollama",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "interpretation": {
+    "information_need": "The brief requires information on the earnings, results, and strategic plans of European automotive manufacturers.",
+    "time_frame": "",
+    "topics": [
+      {
+        "label": "corporate.earnings_and_guidance",
+        "importance": "essential",
+        "reason": "The brief specifically asks for earnings and results."
+      },
+      {
+        "label": "corporate.strategy_and_operations",
+        "importance": "essential",
+        "reason": "The brief specifically asks for the strategy of these companies."
+      },
+      {
+        "label": "markets.equities",
+        "importance": "supporting",
+        "reason": "Earnings and strategy updates for major manufacturers typically impact stock prices and valuations."
+      }
+    ],
+    "geographies": [
+      {
+        "label": "europe",
+        "importance": "essential",
+        "reason": "The brief specifies European car and truck makers."
+      }
+    ],
+    "sectors": [
+      {
+        "label": "consumer.autos",
+        "importance": "essential",
+        "reason": "The brief focuses on car and truck makers."
+      }
+    ],
+    "structural_themes": [],
+    "invalid_labels": {},
+    "fixes": []
+  },
+  "raw_output": "{\n  \"information_need\": \"The brief requires information on the earnings, results, and strategic plans of European automotive manufacturers.\",\n  \"time_frame\": \"\",\n  \"topics\": [\n    {\n      \"label\": \"corporate.earnings_and_guidance\",\n      \"importance\": \"essential\",\n      \"reason\": \"The brief specifically asks for earnings and results.\"\n    },\n    {\n      \"label\": \"corporate.strategy_and_operations\",\n      \"importance\": \"essential\",\n      \"reason\": \"The brief specifically asks for the strategy of these companies.\"\n    },\n    {\n      \"label\": \"markets.equities\",\n      \"importance\": \"supporting\",\n      \"reason\": \"Earnings and strategy updates for major manufacturers typically impact stock prices and valuations.\"\n    }\n  ],\n  \"geographies\": [\n    {\n      \"label\": \"europe\",\n      \"importance\": \"essential\",\n      \"reason\": \"The brief specifies European car and truck makers.\"\n    }\n  ],\n  \"sectors\": [\n    {\n      \"label\": \"consumer.autos\",\n      \"importance\": \"essential\",\n      \"reason\": \"The brief focuses on car and truck makers.\"\n    }\n  ],\n  \"structural_themes\": []\n}",
+  "usage": {
+    "prompt_tokens": 3339,
+    "completion_tokens": 285,
+    "model_reported": "gemma4:12b"
+  },
+  "created": "2026-12-06T15:14:13+00:00"
+}

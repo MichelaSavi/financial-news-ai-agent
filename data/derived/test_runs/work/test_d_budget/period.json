@@ -1,0 +1,11 @@
+{
+  "fingerprint": "5f0e9e2fc276683dffdddab8b729d17241017ba410ae22423d9266e4829c4bb0",
+  "period": {
+    "start": "2012-09-01",
+    "end": "2012-09-30",
+    "quote": "September 2012",
+    "interpretation": "2012-09-01 to 2012-09-30"
+  },
+  "error": "",
+  "raw_output": "{\n  \"has_period\": true,\n  \"start\": \"2012-09-01\",\n  \"end\": \"2012-09-30\",\n  \"quote\": \"September 2012\",\n  \"interpretation\": \"2012-09-01 to 2012-09-30\"\n}"
+}

@@ -1,0 +1,30 @@
+{
+  "created": "2026-12-06T20:33:24+00:00",
+  "brief_id": "brief_7f78bb0cb1",
+  "brief": "Fiscal and monetary policy of Central and Eastern European economies during the first week of September 2012.",
+  "articles_file": "/root/my-analysis/data/derived/test_runs/work/test_e_small/candidates.parquet",
+  "links_csv": "/root/my-analysis/data/derived/test_runs/work/test_e_small/candidate_links.csv",
+  "candidates": 40,
+  "top_k": 6,
+  "returned": 6,
+  "text_chars": 500,
+  "document": "headline + ' ' + first text_chars of text (boilerplate removed, whitespace collapsed)",
+  "vectorizer": {
+    "lowercase": true,
+    "strip_accents": "unicode",
+    "stop_words": "english",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "sublinear_tf": true,
+    "smooth_idf": true,
+    "norm": "l2"
+  },
+  "fit_scope": "candidate articles only; brief transformed with that vocabulary",
+  "vocabulary_size": 1259,
+  "similarity": "cosine",
+  "tie_break": "article_id ascending",
+  "scikit_learn": "1.9.1",
+  "articles_with_zero_similarity": 25
+}

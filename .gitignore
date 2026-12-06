@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Files over GitHub's 100 MB limit (kept locally only)
+data/raw/bloomberg_financial_data.parquet.gzip
+data/derived/training.parquet
+data/derived/training_clean.parquet
+data/derived/testing.parquet
+
+# Local backup archive
+backup_root_pulita.zip

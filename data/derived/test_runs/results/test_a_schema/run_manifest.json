@@ -1,0 +1,32 @@
+{
+  "status": "stopped",
+  "message": "the dataset does not match the schema in data/README.md (see the messages above)",
+  "finished": "2026-12-06T20:12:13+00:00",
+  "seconds": 0.0,
+  "settings": {
+    "dataset": "/root/my-analysis/data/derived/sample_400_gaussian_dates.parquet",
+    "brief_file": "/root/my-analysis/data/derived/test_datasets/briefs/cee_first_week_sep_2012.txt",
+    "text_col": "Article",
+    "max_candidates": 60,
+    "max_hours": 2.0,
+    "top_k": 6,
+    "model": "gemma4:12b",
+    "api": "ollama",
+    "num_ctx": "8192",
+    "think": "false",
+    "temperature": 0,
+    "seed": 42
+  },
+  "steps": [
+    {
+      "step": "1 schema check and cleaning",
+      "status": "failed",
+      "detail": "exit code 1",
+      "seconds": 0.0
+    }
+  ],
+  "intermediate_data": "/root/my-analysis/data/derived/test_runs/work/test_a_schema",
+  "files": [
+    "brief.txt"
+  ]
+}

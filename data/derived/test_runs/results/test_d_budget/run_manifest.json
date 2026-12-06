@@ -1,0 +1,49 @@
+{
+  "status": "stopped",
+  "message": "the estimated time (2.6 h for 9016 articles in the period) exceeds the limit of 2.0 h. Narrow the period in the brief, or raise --max-hours.",
+  "finished": "2026-12-06T20:12:45+00:00",
+  "seconds": 5.7,
+  "settings": {
+    "dataset": "/root/my-analysis/data/derived/test_datasets/bloomberg_2012_09.parquet",
+    "brief_file": "/root/my-analysis/data/derived/test_datasets/briefs/cee_september_2012.txt",
+    "text_col": "Article",
+    "max_candidates": 60,
+    "max_hours": 2.0,
+    "top_k": 6,
+    "model": "gemma4:12b",
+    "api": "ollama",
+    "num_ctx": "8192",
+    "think": "false",
+    "temperature": 0,
+    "seed": 42
+  },
+  "dataset_rows": "9016 (0 duplicates removed), 2012-09-01 to 2012-09-30",
+  "period": "2012-09-01 to 2012-09-30 (from: \"September 2012\")",
+  "candidates_in_period": 9016,
+  "time_estimate_min": 159,
+  "steps": [
+    {
+      "step": "1 schema check and cleaning",
+      "status": "ok",
+      "detail": "exit code 0",
+      "seconds": 0.2
+    },
+    {
+      "step": "2 period of the brief",
+      "status": "ok",
+      "detail": "2012-09-01 to 2012-09-30 (from: \"September 2012\")",
+      "seconds": 5.3
+    },
+    {
+      "step": "3 candidates and time estimate",
+      "status": "failed",
+      "detail": "9016 candidates; screening 226 calls, then full pipeline on 60; estimated 159 min (limit 2.0 h)",
+      "seconds": 0.0
+    }
+  ],
+  "intermediate_data": "/root/my-analysis/data/derived/test_runs/work/test_d_budget",
+  "files": [
+    "brief.txt",
+    "dataset_profile.json"
+  ]
+}

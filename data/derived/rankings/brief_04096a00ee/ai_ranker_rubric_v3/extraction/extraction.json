@@ -1,0 +1,386 @@
+{
+  "brief": "Fiscal and monetary policy of Central and Eastern European economies",
+  "ranking_dir": "data/derived/rankings/brief_04096a00ee/ai_ranker_rubric_v3",
+  "max_chars": null,
+  "created": "2026-12-06T18:56:52+00:00",
+  "status": "ok",
+  "counts": {
+    "received": 6,
+    "excluded": 4,
+    "processed": 2,
+    "failed": 0
+  },
+  "excluded": [
+    {
+      "rank": 3,
+      "article_id": "http://www.bloomberg.com/news/2008-06-04/lockheed-boeing-brains-fizzle-in-humvee-heir-bid-update1-.html",
+      "score": 0,
+      "reason": "not relevant (score 0): not extracted"
+    },
+    {
+      "rank": 4,
+      "article_id": "http://www.bloomberg.com/news/2008-08-06/gemina-s-aeroporti-di-roma-unit-reports-first-half-loss.html",
+      "score": 0,
+      "reason": "not relevant (score 0): not extracted"
+    },
+    {
+      "rank": 5,
+      "article_id": "http://www.bloomberg.com/news/2008-11-25/do-not-waste-this-crisis.html",
+      "score": 0,
+      "reason": "not relevant (score 0): not extracted"
+    },
+    {
+      "rank": 6,
+      "article_id": "http://www.bloomberg.com/news/2009-01-26/corporate-ethics-isn-t-about-rules-it-s-about-honesty.html",
+      "score": 0,
+      "reason": "not relevant (score 0): not extracted"
+    }
+  ],
+  "top6": [
+    {
+      "rank": 1,
+      "article_id": "http://www.bloomberg.com/news/2012-09-03/slowing-polish-economy-may-force-tusk-to-ease-budget-cuts.html",
+      "score": 3,
+      "headline": "Slowing Polish Economy May Force Tusk to Ease Budget Cuts",
+      "date": "2012-09-04",
+      "rationale": "3: P2 (Fiscal policy) is the main topic as the article discusses budget cuts and deficit management; C1 (Europe) is met as Poland is a Central European economy.",
+      "ranker_evidence": "Poland ’s slowing economy is putting pressure on Prime Minister Donald Tusk to ease deficit cuts",
+      "excluded_reason": null
+    },
+    {
+      "rank": 2,
+      "article_id": "http://www.bloomberg.com/news/2009-05-04/how-governments-can-boost-consumption.html",
+      "score": 1,
+      "headline": "How Governments Can Boost Consumption",
+      "date": "2009-05-04",
+      "rationale": "1: P2 (Fiscal policy) is the main topic as the text discusses tax codes and incentives; however, C1 (Geographic focus on Central and Eastern Europe) is not met as the article discusses general government behavior without a specific regional focus.",
+      "ranker_evidence": "governments have long used the tax code to nudge us to change our behavior: tax free investments to save for retirement, tax credits",
+      "excluded_reason": null
+    },
+    {
+      "rank": 3,
+      "article_id": "http://www.bloomberg.com/news/2008-06-04/lockheed-boeing-brains-fizzle-in-humvee-heir-bid-update1-.html",
+      "score": 0,
+      "headline": "Lockheed, Boeing Brains Fizzle in Humvee-Heir Bid",
+      "date": "2008-06-04",
+      "rationale": "0: Both P1 (monetary policy) and P2 (fiscal policy) are absent from the text; C1 (Europe) is not met as the article focuses on US defense contracts.",
+      "ranker_evidence": "Lockheed Martin Corp. (LMT) and Boeing Co., each aiming to win a $40 billion U.S. order to replace the Humvee transports",
+      "excluded_reason": "not relevant (score 0): not extracted"
+    },
+    {
+      "rank": 4,
+      "article_id": "http://www.bloomberg.com/news/2008-08-06/gemina-s-aeroporti-di-roma-unit-reports-first-half-loss.html",
+      "score": 0,
+      "headline": "Gemina's Aeroporti di Roma Unit Reports First-Half Loss",
+      "date": "2008-08-06",
+      "rationale": "0: Both P1 (monetary policy) and P2 (fiscal policy) are absent; the article is about corporate earnings for a specific airport management unit.",
+      "ranker_evidence": "Gemina SpA (GEM) 's Aeroporti di Roma SpA unit, which manages Rome 's two airports, posted a first-half loss of 4.6 million euros",
+      "excluded_reason": "not relevant (score 0): not extracted"
+    },
+    {
+      "rank": 5,
+      "article_id": "http://www.bloomberg.com/news/2008-11-25/do-not-waste-this-crisis.html",
+      "score": 0,
+      "headline": "Do Not Waste This Crisis",
+      "date": "2008-11-25",
+      "rationale": "0: Both P1 and P2 are absent; C1 is not met as the article focuses on the US (Obama's chief of staff).",
+      "ranker_evidence": "President-Elect Obama's chief of staff, Rahm Emanuel, recently said : \"You never want a serious crisis to go to waste.\"",
+      "excluded_reason": "not relevant (score 0): not extracted"
+    },
+    {
+      "rank": 6,
+      "article_id": "http://www.bloomberg.com/news/2009-01-26/corporate-ethics-isn-t-about-rules-it-s-about-honesty.html",
+      "score": 0,
+      "headline": "Corporate Ethics Isn't About Rules; It's About Honesty",
+      "date": "2009-01-27",
+      "rationale": "0: Both P1 (monetary policy) and P2 (fiscal policy) are absent from the text; C1 (Central and Eastern Europe) is not met.",
+      "ranker_evidence": "Corporate Ethics Isn't About Rules; It's About Honesty",
+      "excluded_reason": "not relevant (score 0): not extracted"
+    }
+  ],
+  "articles": [
+    {
+      "rank": 1,
+      "article_id": "http://www.bloomberg.com/news/2012-09-03/slowing-polish-economy-may-force-tusk-to-ease-budget-cuts.html",
+      "score": 3,
+      "headline": "Slowing Polish Economy May Force Tusk to Ease Budget Cuts",
+      "date": "2012-09-04",
+      "rationale": "3: P2 (Fiscal policy) is the main topic as the article discusses budget cuts and deficit management; C1 (Europe) is met as Poland is a Central European economy.",
+      "source_url": "http://www.bloomberg.com/news/2012-09-03/slowing-polish-economy-may-force-tusk-to-ease-budget-cuts.html",
+      "user_prompt": "Headline: Slowing Polish Economy May Force Tusk to Ease Budget Cuts\nText (complete, 7319 characters): Poland ’s slowing economy is putting pressure on Prime Minister Donald Tusk to ease deficit cuts to avoid the fate of other European Union nations where austerity measures to tackle the debt crisis helped suffocate growth. Tusk’s Cabinet approved a revised 2013 budget after the economy expanded at the slowest pace in 11 quarters in the three months through June, the government’s office said in an e-mailed statement. Growth will ease to 2.2 percent instead of a previously forecast 2.9 percent, according to the statement, which didn’t release a new deficit target. While Poland will stick to a plan to cut the 2012 budget gap within the EU’s limit of 3 percent of output, keeping its 2.2 percent goal for 2013 would “mean we end up next year with zero growth or even a recession,” said Jakub Szulc, a member of Tusk’s Civic Platform who sits on Parliament’s Public Finances Commission. “We can’t drop the long-term goal for a 1 percent deficit in 2015, but next year’s plan obviously needs to be adjusted,” Szulc said by phone from Warsaw today. “Foreign investors will understand this because it’s growth that matters for the international credibility of countries these days.” Tusk, the first Polish premier to serve a second term since communism ended in 1989, must weigh EU deficit demands against concerns that further spending cuts may damp growth in the nation of 38 million people, whose GDP-per-capita is 40 percent below the 27-nation bloc’s average. While his Cabinet still enjoys broad support in polls, governments across Europe have collapsed after protests against austerity policies that helped plunge economies from Romania to Spain into recession. ‘Politically Unpopular’ “With the economy slowing, the already poor state of the labor market is likely to get worse,” William Jackson , London- based economist at Capital Economics Ltd., said in an e-mailed comment. “As such, any further fiscal austerity measures to meet budget deficit targets are likely to be politically unpopular. What’s more, they could also be counterproductive.” Gross domestic product expanded 2.4 percent in the second quarter from a year earlier as a tighter budget policy and declining real wages curbed domestic demand. While the EU’s biggest eastern economy is still expanding at the third-fastest rate in the bloc, the slowdown is stoking concern about the future, weakening the zloty 2.6 percent against the euro since Aug. 27, making it the worst-performer among 25 emerging-market currencies tracked by Bloomberg. New Forecast Tusk has said he will give a parliamentary speech, probably next week, to outline measures aimed at tackling threats to the economy. The central bank’s Monetary Policy Council also begins a two-day meeting in Warsaw today and will keep the benchmark interest rate at 4.75 percent, according to 24 of 25 analysts surveyed by Bloomberg News. “There is a room to reduce which, if necessary, I’m sure we’ll utilize,” Governor Marek Belka told Bloomberg Television in a weekend interview in Wyoming. The rate decision will be announced tomorrow. Poland plans to reduce its deficit to 2.9 percent of GDP this year, within the EU ceiling for the first time since 2007 and down from 5.1 percent last year and 7.8 percent in 2010. Ludwik Kotecki, the chief economist at the Finance Ministry , said last month that the government will continue consolidating finances if economic growth isn’t at risk. Next Year The economy will slow “more or less” to 2.5 percent in 2012 from 4.3 percent last year, Finance Minister Jacek Rostowski told reporters last week in Warsaw. Next year’s central budget deficit will total 35.6 billion zloty ($10.7 billion), 600 million zloty more than initially planned, the government said after today’s meeting. The general government shortfall, which includes all state expenses, wasn’t revised from 2.2 percent of gross domestic product. “The central budget deficit at more or less the same level as 2012 suggests the general government deficit won’t be cut to 2.2 percent,” said Maciej Reluga , chief economist at Bank Zachodni WBK in Warsaw. “Still, amid a considerable deterioration of Europe’s economic climate, we don’t think this will diminish the assessment of Polish fiscal policy.” Poland plans to reduce the budget gap to within the EU’s limit of 3 percent this year, the first time since 2007. The European Commission, the EU’s executive arm, has given Poland until the end of this year to cut the deficit to 3 percent. Failing to do so may cost the country access to development grants that totaled 67 billion euros ($84 billion) and added an average of 1 percentage point per year to gross domestic product in the seven years through 2013. The Brussels-based commission forecasts the economy will grow 2.7 percent in 2012, the most in the EU. The expansion slowing next year to less than the 1.6 percent rate posted in 2009, when Poland was the only EU member to avoid a slump, “can’t be ruled out,” Maja Goettig , a member of Tusk’s Council of Economic Advisers , said by phone on Aug. 31. “The effects of fiscal consolidation, uncertainty over the external environment and a weakening labor market are increasingly visible in the data,” Magdalena Polan, an economist at Goldman Sachs in London , said in a note Aug. 30. “This is likely to continue in the second half, in our view, keeping growth below potential.” Labor Market Jobs growth slowed to zero in July from 3.3 percent a year earlier, the lowest in 25 months, while the unemployment rate has been stuck between 11.4 percent and 13.5 percent for two years, even as the economy outperformed most EU peers. It will stay at about that level through 2013, the government predicts. Tusk, who began his second term in October, doesn’t face any immediate political threats to his coalition, which has a four-seat majority in parliament. The current legislature’s term ends in three years. Still, 64 percent of Poles are increasingly concerned about the economy’s future, up 5 percentage points from July, according to an Aug. 14-23 poll of 1,011 people by Warsaw-based researcher CBOS. No margin of error was given. Bond Yields Tusk, 55, has credited policies aimed at narrowing the deficit with helping to reduce borrowing costs. The yield on the government’s five-year bond reached a record low of 4.22 percent at 2:45 p.m. Warsaw time, down from 5.05 percent on Oct. 10 after Tusk’s re-election, according to generic data compiled by Bloomberg. The cost to insure Polish debt against non-payment for five years using credit-default swaps rose one basis point to 152, data compiled by Bloomberg show. The swaps cost 89 basis points less than the average for countries in eastern Europe, the Middle East and Africa included in the Markit iTraxx SovX CEEMEA Index, compared with an average difference of 78 basis points in the first half of 2012. “In the light of weakening economy, we should definitely keep some public investments, which may not be possible if we continue reducing the deficit at the pace we have outlined so far,” Jacek Wisniewski, also a member of Tusk’s Council of Economic Advisers, said by phone yesterday. Sticking to 3 percent in 2013 “won’t mean any loosening” and “will avoid a further tightening of fiscal policy, which is what’s required when an economy slows,” he said.",
+      "raw_output": "{\n  \"central_event\": {\n    \"text\": \"Poland's slowing economy is pressuring Prime Minister Donald Tusk to adjust 2013 budget deficit cuts to avoid stifling growth.\",\n    \"kind\": \"fact\",\n    \"quote\": \"Poland ’s slowing economy is putting pressure on Prime Minister Donald Tusk to ease deficit cuts\"\n  },\n  \"items\": [\n    {\n      \"type\": \"number\",\n      \"text\": \"The economy is projected to grow at 2.2 percent in 2013, a decrease from the previous forecast of 2.9 percent.\",\n      \"kind\": \"forecast\",\n      \"quote\": \"Growth will ease to 2.2 percent instead of a previously forecast 2.9 percent\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"The central budget deficit for next year is set at 35.6 billion zloty ($10.7 billion), which is 600 million zloty higher than initially planned.\",\n      \"kind\": \"fact\",\n      \"quote\": \"Next year’s central budget deficit will total 35.6 billion zloty ($10.7 billion), 600 million zloty more than initially planned\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"The zloty weakened by 2.6 percent against the euro since August 27, becoming the worst-performing emerging-market currency tracked by Bloomberg.\",\n      \"kind\": \"fact\",\n      \"quote\": \"weakening the zloty 2.6 percent against the euro since Aug. 27, making it the worst-performer\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"Poland aims to reduce its deficit to 2.9 percent of GDP this year, down from 5.1 percent last year and 7.8 percent in 2010.\",\n      \"kind\": \"fact\",\n      \"quote\": \"Poland plans to reduce its deficit to 2.9 percent of GDP this year... down from 5.1 percent last year and 7.8 percent in 2010\"\n    },\n    {\n      \"type\": \"financial_implication\",\n      \"text\": \"Failure to cut the deficit to 3 percent by the end of the year may result in the loss of development grants totaling 67 billion euros ($84 billion).\",\n      \"kind\": \"uncertain\",\n      \"quote\": \"Failing to do so may cost the country access to development grants that totaled 67 billion euros ($84 billion)\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"The yield on the government’s five-year bond hit a record low of 4.22 percent.\",\n      \"kind\": \"fact\",\n      \"quote\": \"The yield on the government’s five-year bond reached a record low of 4.22 percent\"\n    },\n    {\n      \"type\": \"entity\",\n      \"text\": \"Donald Tusk, the Prime Minister of Poland.\",\n      \"kind\": \"fact\",\n      \"quote\": \"Prime Minister Donald Tusk\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"The unemployment rate has remained between 11.4 percent and 13.5 percent for two years.\",\n      \"kind\": \"fact\",\n      \"quote\": \"the unemployment rate has been stuck between 11.4 percent and 13.5 percent for two years\"\n    }\n  ],\n  \"summary\": \"Poland's economic growth is slowing, leading the government to revise its 2013 growth forecast downward to 2.2 percent. Prime Minister Donald Tusk faces pressure to balance EU deficit reduction requirements with the need to maintain economic growth and avoid a recession. The government has already increased the planned central budget deficit for next year by 600 million zloty.\",\n  \"summary_quotes\": [\n    \"Growth will ease to 2.2 percent instead of a previously forecast 2.9 percent\",\n    \"Tusk... must weigh EU deficit demands against concerns that further spending cuts may damp growth\",\n    \"Next year’s central budget deficit will total 35.6 billion zloty ($10.7 billion), 600 million zloty more than initially planned\"\n  ],\n  \"not_available\": [\n    \"financial_implications\"\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 2105,
+        "completion_tokens": 1013,
+        "model_reported": "gemma4:12b"
+      },
+      "attempts": 1,
+      "latency_s": 60.4,
+      "coverage": {
+        "chars_total": 7319,
+        "chars_sent": 7319,
+        "parts": 1,
+        "capped_by_max_chars": false,
+        "chars_not_analysed": 0,
+        "warnings": []
+      },
+      "error": null,
+      "extraction": {
+        "central_event": {
+          "text": "Poland's slowing economy is pressuring Prime Minister Donald Tusk to adjust 2013 budget deficit cuts to avoid stifling growth.",
+          "kind": "fact",
+          "quote": "Poland ’s slowing economy is putting pressure on Prime Minister Donald Tusk to ease deficit cuts",
+          "quote_verified": true,
+          "quote_joined_fragments": false
+        },
+        "items": [
+          {
+            "type": "number",
+            "text": "The economy is projected to grow at 2.2 percent in 2013, a decrease from the previous forecast of 2.9 percent.",
+            "kind": "forecast",
+            "quote": "Growth will ease to 2.2 percent instead of a previously forecast 2.9 percent",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "The central budget deficit for next year is set at 35.6 billion zloty ($10.7 billion), which is 600 million zloty higher than initially planned.",
+            "kind": "fact",
+            "quote": "Next year’s central budget deficit will total 35.6 billion zloty ($10.7 billion), 600 million zloty more than initially planned",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "The zloty weakened by 2.6 percent against the euro since August 27, becoming the worst-performing emerging-market currency tracked by Bloomberg.",
+            "kind": "fact",
+            "quote": "weakening the zloty 2.6 percent against the euro since Aug. 27, making it the worst-performer",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "Poland aims to reduce its deficit to 2.9 percent of GDP this year, down from 5.1 percent last year and 7.8 percent in 2010.",
+            "kind": "fact",
+            "quote": "Poland plans to reduce its deficit to 2.9 percent of GDP this year... down from 5.1 percent last year and 7.8 percent in 2010",
+            "quote_verified": true,
+            "quote_joined_fragments": true
+          },
+          {
+            "type": "financial_implication",
+            "text": "Failure to cut the deficit to 3 percent by the end of the year may result in the loss of development grants totaling 67 billion euros ($84 billion).",
+            "kind": "uncertain",
+            "quote": "Failing to do so may cost the country access to development grants that totaled 67 billion euros ($84 billion)",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "The yield on the government’s five-year bond hit a record low of 4.22 percent.",
+            "kind": "fact",
+            "quote": "The yield on the government’s five-year bond reached a record low of 4.22 percent",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "entity",
+            "text": "Donald Tusk, the Prime Minister of Poland.",
+            "kind": "fact",
+            "quote": "Prime Minister Donald Tusk",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "The unemployment rate has remained between 11.4 percent and 13.5 percent for two years.",
+            "kind": "fact",
+            "quote": "the unemployment rate has been stuck between 11.4 percent and 13.5 percent for two years",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          }
+        ],
+        "summary": "Poland's economic growth is slowing, leading the government to revise its 2013 growth forecast downward to 2.2 percent. Prime Minister Donald Tusk faces pressure to balance EU deficit reduction requirements with the need to maintain economic growth and avoid a recession. The government has already increased the planned central budget deficit for next year by 600 million zloty.",
+        "summary_quotes": [
+          {
+            "quote": "Growth will ease to 2.2 percent instead of a previously forecast 2.9 percent",
+            "quote_verified": true
+          },
+          {
+            "quote": "Tusk... must weigh EU deficit demands against concerns that further spending cuts may damp growth",
+            "quote_verified": true
+          },
+          {
+            "quote": "Next year’s central budget deficit will total 35.6 billion zloty ($10.7 billion), 600 million zloty more than initially planned",
+            "quote_verified": true
+          }
+        ],
+        "not_available_claimed": [
+          "financial_implications"
+        ],
+        "not_available": [],
+        "problems": [
+          "'financial_implications' claimed not available but verified financial_implication items were extracted"
+        ],
+        "unverified_quotes": 0
+      }
+    },
+    {
+      "rank": 2,
+      "article_id": "http://www.bloomberg.com/news/2009-05-04/how-governments-can-boost-consumption.html",
+      "score": 1,
+      "headline": "How Governments Can Boost Consumption",
+      "date": "2009-05-04",
+      "rationale": "1: P2 (Fiscal policy) is the main topic as the text discusses tax codes and incentives; however, C1 (Geographic focus on Central and Eastern Europe) is not met as the article discusses general government behavior without a specific regional focus.",
+      "source_url": "http://www.bloomberg.com/news/2009-05-04/how-governments-can-boost-consumption.html",
+      "user_prompt": "Headline: How Governments Can Boost Consumption\nText (complete, 5210 characters): Governments are prolific marketers. The armed forces advertise to recruit volunteers. Health agencies advise us to buckle up and quit smoking. In addition to information and persuasion, governments have long used the tax code to nudge us to change our behavior: tax free investments to save for retirement, tax credits on the purchase of energy saving products. When persuasion and price incentives prove insufficient, governments can go one step further than commercial marketers: regulate and legislate compliance. The current recession has caused many consumers to cut back on consumption and increase savings, especially in countries where social safety nets are underdeveloped. Governments are responding with programs both to increase the availability of bank credit and to promote consumption. Nowhere is this more evident than in China where the savings rate has been 50% and domestic consumption must be stimulated to compensate for the fall in overseas demand for Chinese-made goods. Twenty million Chinese workers have lost their jobs in the past nine months as 100,000 factories have closed. In conjunction with increased infrastructure spending, provincial and city governments in China have introduced a variety of coupon and voucher programs to stimulate short-term consumption. Some local governments are paying their own employees partly in vouchers that have to be spent within specified time periods. Others are targeting farmers and rural consumers with price-off coupons to boost sales of durable goods such as cars and televisions. Finally, Hangzhou has been issuing books of discount coupons in other provinces to sustain visits to the city's tourist attractions. These coupon books typically offer 20-25% price reductions and are now available to foreign tourists on presentation of a passport. There are several problems with these programs. First, if the vouchers are redeemable only through certain designated stores and for specified brands, there are obvious risks of abuse as marketers seek to be included on the preferred lists. Second, many programs require the consumer to pay full price at the point-of-sale and to bring paperwork to a government office to secure the rebate. The absence of an immediate price cut at the point-of-sale does not help the cash poor consumer to make a purchase. In addition, the cumbersome redemption process means not all rebates will be claimed and minor government officials may be tempted to extract payments for faster claims processing In Europe, governments are promoting consumer spending through car scrappage programs. In Germany, for example, consumers trading in cars nine or more years old (the average age of cars on the road is eight and a half) receive a 2,500 Euro rebate on the purchase of a new fuel-efficient car. The environmental objective of reducing auto emissions justifies the investment. The incentive attracted twice as many buyers as expected. German car sales increased 40% year-on-year in March 2009 following the launch of the program. Since then, the rate of increase has stabilized at 21%. Similar programs have been introduced in France, Spain and other Euopean countries. Although the United Kingdom has been less enthusiastic as 86% of cars sold in Britain are imported, the government is going ahead as an assist to the many local dealers and component manufacturers. The idea has now crossed the Atlantic and is being considered by United States lawmakers. Over 50% of cars sold in the USA are made there. However, six questions need to be answered before this program gets the green light: 1. Is it appropriate to single out one industry for government subsidy, no matter how significant the percentage of industrial consumption it accounts for? Will a car subsidy undercut sales of new household appliances, for example? 2. Will a car subsidy simply bring forward sales that would have been made in future years? Or will a scrappage program encourage consumers who have never bought a new car to do so for the first time? 3. Should the subsidy be restricted to small cars? To fuel-efficient cars (however defined)? To all cars made by the American \"Big Three\"? To all American-made cars (whether manufactured by GM or Toyota), or open to all cars of any origin? 4. Given annual emissions inspections in most states, are there enough fuel-inefficient nine year old cars in the USA to justify the bureaucracy involved to provide this incentive? The average car on the road in the USA is close to nine years old, while the average light truck is 6.5 years old. 5. Will a taxpayer-funded rebate be passed through to consumers or will car manufacturers and dealers simply cut their discounts proportionately, leaving effective retail prices unchanged? 6. What percentage increase in new car registrations is needed to justify the program costs to the taxpayer, at alternative rebate levels? Goldman Sachs considers a 15% increase in year-on-year vehicle demand possible. Bill Ford, Chairman of Ford Motor, says in a recent Fortune Magazine article: \"We urge lawmakers to quickly implement this market-based incentive. It constitutes a clear win for the consumer, the economy and the environment.\" Do you agree?",
+      "raw_output": "{\n  \"central_event\": {\n    \"text\": \"Governments are implementing various programs, such as coupons and car scrappage schemes, to stimulate domestic consumption during a recession.\",\n    \"kind\": \"fact\",\n    \"quote\": \"Governments are responding with programs both to increase the availability of bank credit and to promote consumption.\"\n  },\n  \"items\": [\n    {\n      \"type\": \"number\",\n      \"text\": \"The savings rate in China has reached 50%.\",\n      \"kind\": \"fact\",\n      \"quote\": \"the savings rate has been 50%\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"Twenty million Chinese workers lost their jobs in the past nine months.\",\n      \"kind\": \"fact\",\n      \"quote\": \"Twenty million Chinese workers have lost their jobs in the past nine months\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"100,000 factories closed in China.\",\n      \"kind\": \"fact\",\n      \"quote\": \"100,000 factories have closed\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"Hangzhou discount coupons offer 20-25% price reductions.\",\n      \"kind\": \"fact\",\n      \"quote\": \"typically offer 20-25% price reductions\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"German car sales increased 40% year-on-year in March 2009 after a scrappage program launch.\",\n      \"kind\": \"fact\",\n      \"quote\": \"German car sales increased 40% year-on-year in March 2009\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"The rate of car sales increase in Germany stabilized at 21% after the initial spike.\",\n      \"kind\": \"fact\",\n      \"quote\": \"the rate of increase has stabilized at 21%\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"Consumers in Germany trading cars nine or more years old receive a 2,500 Euro rebate.\",\n      \"kind\": \"fact\",\n      \"quote\": \"receive a 2,500 Euro rebate\"\n    },\n    {\n      \"type\": \"number\",\n      \"text\": \"Goldman Sachs estimates a 15% increase in year-on-year vehicle demand is possible.\",\n      \"kind\": \"forecast\",\n      \"quote\": \"Goldman Sachs considers a 15% increase in year-on-year vehicle demand possible\"\n    },\n    {\n      \"type\": \"financial_implication\",\n      \"text\": \"The car scrappage program in Germany attracted twice as many buyers as expected.\",\n      \"kind\": \"fact\",\n      \"quote\": \"The incentive attracted twice as many buyers as expected.\"\n    },\n    {\n      \"type\": \"entity\",\n      \"text\": \"Bill Ford, Chairman of Ford Motor, supports the implementation of market-based incentives.\",\n      \"kind\": \"opinion\",\n      \"quote\": \"Bill Ford, Chairman of Ford Motor, says... 'We urge lawmakers to quickly implement this market-based incentive.'\"\n    }\n  ],\n  \"summary\": \"Governments are using various tools like vouchers and car scrappage programs to boost consumption during a recession, with notable examples in China and Europe. While these programs have shown success in Germany, their effectiveness and economic impact are being debated by lawmakers in the United States.\",\n  \"summary_quotes\": [\n    \"Governments are responding with programs both to increase the availability of bank credit and to promote consumption.\",\n    \"German car sales increased 40% year-on-year in March 2009 following the launch of the program.\",\n    \"The idea has now crossed the Atlantic and is being considered by United States lawmakers.\"\n  ],\n  \"not_available\": [\n    \"financial_implications\"\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1392,
+        "completion_tokens": 905,
+        "model_reported": "gemma4:12b"
+      },
+      "attempts": 1,
+      "latency_s": 49.4,
+      "coverage": {
+        "chars_total": 5210,
+        "chars_sent": 5210,
+        "parts": 1,
+        "capped_by_max_chars": false,
+        "chars_not_analysed": 0,
+        "warnings": []
+      },
+      "error": null,
+      "extraction": {
+        "central_event": {
+          "text": "Governments are implementing various programs, such as coupons and car scrappage schemes, to stimulate domestic consumption during a recession.",
+          "kind": "fact",
+          "quote": "Governments are responding with programs both to increase the availability of bank credit and to promote consumption.",
+          "quote_verified": true,
+          "quote_joined_fragments": false
+        },
+        "items": [
+          {
+            "type": "number",
+            "text": "The savings rate in China has reached 50%.",
+            "kind": "fact",
+            "quote": "the savings rate has been 50%",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "Twenty million Chinese workers lost their jobs in the past nine months.",
+            "kind": "fact",
+            "quote": "Twenty million Chinese workers have lost their jobs in the past nine months",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "100,000 factories closed in China.",
+            "kind": "fact",
+            "quote": "100,000 factories have closed",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "Hangzhou discount coupons offer 20-25% price reductions.",
+            "kind": "fact",
+            "quote": "typically offer 20-25% price reductions",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "German car sales increased 40% year-on-year in March 2009 after a scrappage program launch.",
+            "kind": "fact",
+            "quote": "German car sales increased 40% year-on-year in March 2009",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "The rate of car sales increase in Germany stabilized at 21% after the initial spike.",
+            "kind": "fact",
+            "quote": "the rate of increase has stabilized at 21%",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "Consumers in Germany trading cars nine or more years old receive a 2,500 Euro rebate.",
+            "kind": "fact",
+            "quote": "receive a 2,500 Euro rebate",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "number",
+            "text": "Goldman Sachs estimates a 15% increase in year-on-year vehicle demand is possible.",
+            "kind": "forecast",
+            "quote": "Goldman Sachs considers a 15% increase in year-on-year vehicle demand possible",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "financial_implication",
+            "text": "The car scrappage program in Germany attracted twice as many buyers as expected.",
+            "kind": "fact",
+            "quote": "The incentive attracted twice as many buyers as expected.",
+            "quote_verified": true,
+            "quote_joined_fragments": false
+          },
+          {
+            "type": "entity",
+            "text": "Bill Ford, Chairman of Ford Motor, supports the implementation of market-based incentives.",
+            "kind": "opinion",
+            "quote": "Bill Ford, Chairman of Ford Motor, says... 'We urge lawmakers to quickly implement this market-based incentive.'",
+            "quote_verified": true,
+            "quote_joined_fragments": true
+          }
+        ],
+        "summary": "Governments are using various tools like vouchers and car scrappage programs to boost consumption during a recession, with notable examples in China and Europe. While these programs have shown success in Germany, their effectiveness and economic impact are being debated by lawmakers in the United States.",
+        "summary_quotes": [
+          {
+            "quote": "Governments are responding with programs both to increase the availability of bank credit and to promote consumption.",
+            "quote_verified": true
+          },
+          {
+            "quote": "German car sales increased 40% year-on-year in March 2009 following the launch of the program.",
+            "quote_verified": true
+          },
+          {
+            "quote": "The idea has now crossed the Atlantic and is being considered by United States lawmakers.",
+            "quote_verified": true
+          }
+        ],
+        "not_available_claimed": [
+          "financial_implications"
+        ],
+        "not_available": [],
+        "problems": [
+          "'financial_implications' claimed not available but verified financial_implication items were extracted"
+        ],
+        "unverified_quotes": 0
+      }
+    }
+  ],
+  "model": "gemma4:12b",
+  "api": "ollama",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "prompt_sha256": "20ac9d03f1551fbd277bf8281f3bd8da0b5b973c27fb56bfbc9bfd65070fe515",
+  "num_ctx_choice": {
+    "base": 8192,
+    "max": 32768,
+    "needed_tokens_longest": 4287,
+    "used": 8192,
+    "chars_per_token_estimate": 4.0,
+    "output_reserve_tokens": 2048
+  }
+}

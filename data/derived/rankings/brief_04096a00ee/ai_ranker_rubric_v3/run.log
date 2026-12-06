@@ -1,0 +1,18 @@
+Loaded 400 articles from data/derived/sample_400_gaussian_dates.parquet
+Kept 25 articles listed in data/derived/rankings/brief_04096a00ee/ai_ranker_rubric_v3/candidates.csv
+Saved classifications found for 25 of 25 articles in data/derived/classifications/annotazioni_manuali_50/labels.jsonl (the others are rated on their text only)
+mandatory_constraints: C1 Geographic focus on Central and Eastern Europe. ['europe']
+central_priorities: P1 Monetary policy actions and decisions. ['policy.monetary']; P2 Fiscal policy actions and decisions. ['policy.fiscal']
+preferred_aspects: (none)
+Skipped 0 articles already rated: 25 to rate
+10/25 rated, 13.2 s/article, about 3 min left (failed 0)
+20/25 rated, 12.9 s/article, about 1 min left (failed 0)
+25/25 rated, 12.8 s/article, about 0 min left (failed 0)
+Ranked 25 articles (25 rated, 0 failed). unverified_evidence: 0, inconsistent_scores: 0, with_label_text_conflicts: 0, rationale_without_requirement_id: 0. Top 6 -> data/derived/rankings/brief_04096a00ee/ai_ranker_rubric_v3/top_k.csv; full -> data/derived/rankings/brief_04096a00ee/ai_ranker_rubric_v3/ranking_full.csv
+ rank  score                                                  headline
+    1      3 Slowing Polish Economy May Force Tusk to Ease Budget Cuts
+    2      1                     How Governments Can Boost Consumption
+    3      0         Lockheed, Boeing Brains Fizzle in Humvee-Heir Bid
+    4      0   Gemina's Aeroporti di Roma Unit Reports First-Half Loss
+    5      0                                  Do Not Waste This Crisis
+    6      0    Corporate Ethics Isn't About Rules; It's About Honesty

@@ -1,0 +1,44 @@
+{
+  "verified_at": "2026-12-06T20:38:43+00:00",
+  "verdict": "pass_with_warnings",
+  "counts": {
+    "input_rows": {
+      "n": 40,
+      "reason": "rows in /root/my-analysis/data/derived/test_runs/work/test_e_small/candidates.parquet"
+    },
+    "candidates": {
+      "n": 40,
+      "reason": "kept because listed in /root/my-analysis/data/derived/test_runs/work/test_e_small/candidate_links.csv"
+    },
+    "classified": {
+      "n": 40,
+      "reason": "candidates with an error-free record in /root/my-analysis/data/derived/test_runs/work/test_e_small/classification/labels.jsonl"
+    },
+    "rated": {
+      "n": 40,
+      "reason": "candidates with a valid 0-3 score"
+    },
+    "ranked": {
+      "n": 40,
+      "reason": "rows in ranking_full.csv"
+    },
+    "top_k": {
+      "n": 6,
+      "reason": "top_k=6 (returned min(top_k, rated) = 6)"
+    },
+    "baseline_ranked": {
+      "n": 40,
+      "reason": "rows in /root/my-analysis/data/derived/test_runs/work/test_e_small/baseline/ranking_full.csv"
+    }
+  },
+  "issues_by_severity": {
+    "warning": 4,
+    "review": 11
+  },
+  "issues_by_check": {
+    "review:ranker:label_text_conflict": 4,
+    "review:ranker:rationale_status_mismatch": 1,
+    "review:ranker:score_vs_rule": 6,
+    "warning:classifier:evidence_not_in_text": 4
+  }
+}

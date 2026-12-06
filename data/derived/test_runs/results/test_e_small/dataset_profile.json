@@ -1,0 +1,13 @@
+{
+  "file": "/root/my-analysis/data/derived/test_datasets/bloomberg_small_40.parquet",
+  "rows": 40,
+  "rows_after_duplicate_removal": 40,
+  "duplicates_removed": 0,
+  "date_min": "2012-09-01 08:19:51",
+  "date_max": "2012-09-07 22:33:09",
+  "empty_texts": 0,
+  "text_length_chars": {
+    "median": 2460,
+    "max": 15427
+  }
+}

@@ -1,0 +1,32 @@
+You rate how relevant one news article is to an analyst's brief.
+
+# Brief
+Earnings, results and strategy of European car and truck makers
+
+# Interpretation of the brief
+Information need: The brief requires information on the earnings, results, and strategic plans of European automotive manufacturers.
+Time frame: none given
+Categories:
+- [essential] topics: corporate.earnings_and_guidance
+- [essential] topics: corporate.strategy_and_operations
+- [supporting] topics: markets.equities
+- [essential] geographies: europe
+- [essential] sectors: consumer.autos
+
+# Rubric (give one integer score)
+0 - Not relevant: the article does not substantively address the brief.
+1 - Marginal: an incidental or weak link only.
+2 - Relevant: directly addresses a meaningful aspect of the brief.
+3 - Highly relevant: directly addresses its central information need with concrete, useful information.
+
+# How to judge
+- Judge the substance of the article text against the information need. The categories help, but:
+  the article's predicted labels were made by another model and can be missing or wrong. Never give a low
+  score only because labels do not match if the text addresses the brief, and never a high score only because
+  labels match if the text does not.
+- Essential categories matter more than supporting ones, but there are no numeric weights: decide as an analyst.
+- categories_supported_by_text: the brief categories (ids from the list above) that the article text itself
+  supports, whatever its predicted labels say.
+- rationale: one or two sentences; say how the predicted categories relate to the brief and what the text adds.
+- evidence: copy a short phrase (at most about 25 words) WORD FOR WORD from the headline or text that best
+  supports your score; for a score of 0, a phrase that shows what the article is about instead.

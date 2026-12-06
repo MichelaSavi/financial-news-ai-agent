@@ -1,0 +1,6 @@
+Loaded 400 articles from data/derived/sample_400_gaussian_dates.parquet
+Kept 50 articles listed in annotazioni_manuali_50.csv (50 links in the file)
+Skipped 0 articles already labelled in data/derived/classifications/annotazioni_manuali_50/labels.jsonl: 50 to do
+25/50 done, 15.0 s/article, about 0.1 h left (errors 0, with invalid labels 0)
+50/50 done, 14.3 s/article, about 0.0 h left (errors 0, with invalid labels 0)
+Run finished: 50 labelled, 0 errors, 0 with invalid labels removed, 0 with rule fixes, 0 calls with a possibly truncated prompt, 12 with unverified evidence. Output: data/derived/classifications/annotazioni_manuali_50

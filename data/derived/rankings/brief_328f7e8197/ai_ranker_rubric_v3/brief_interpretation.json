@@ -1,0 +1,71 @@
+{
+  "brief_id": "brief_328f7e8197",
+  "brief": "Earnings, results and strategy of European car and truck makers",
+  "rubric": "v3",
+  "fingerprint": "9720654aae381db76513a7097cd52c21c87fe53735a72d7907140bf2c2611128",
+  "model": "gemma4:12b",
+  "api": "ollama",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "interpretation": {
+    "information_need": "The brief seeks a comprehensive overview of the financial performance and strategic direction of European automotive manufacturers.",
+    "time_frame": "",
+    "mandatory_constraints": [
+      {
+        "id": "C1",
+        "role": "constraint",
+        "description": "The entities must be car and truck makers.",
+        "brief_quote": "car and truck makers",
+        "quote_verified": true,
+        "categories": [
+          "consumer.autos"
+        ]
+      },
+      {
+        "id": "C2",
+        "role": "constraint",
+        "description": "The entities must be located in Europe.",
+        "brief_quote": "European",
+        "quote_verified": true,
+        "categories": [
+          "europe"
+        ]
+      }
+    ],
+    "central_priorities": [
+      {
+        "id": "P1",
+        "role": "priority",
+        "description": "Reported earnings and financial results.",
+        "brief_quote": "Earnings, results",
+        "quote_verified": true,
+        "categories": [
+          "corporate.earnings_and_guidance"
+        ]
+      },
+      {
+        "id": "P2",
+        "role": "priority",
+        "description": "The strategic plans and operational direction of these companies.",
+        "brief_quote": "strategy",
+        "quote_verified": true,
+        "categories": [
+          "corporate.strategy_and_operations"
+        ]
+      }
+    ],
+    "preferred_aspects": [],
+    "problems": []
+  },
+  "raw_output": "{\n  \"information_need\": \"The brief seeks a comprehensive overview of the financial performance and strategic direction of European automotive manufacturers.\",\n  \"time_frame\": \"\",\n  \"mandatory_constraints\": [\n    {\n      \"description\": \"The entities must be car and truck makers.\",\n      \"brief_quote\": \"car and truck makers\",\n      \"categories\": [\n        \"consumer.autos\"\n      ]\n    },\n    {\n      \"description\": \"The entities must be located in Europe.\",\n      \"brief_quote\": \"European\",\n      \"categories\": [\n        \"europe\"\n      ]\n    }\n  ],\n  \"central_priorities\": [\n    {\n      \"description\": \"Reported earnings and financial results.\",\n      \"brief_quote\": \"Earnings, results\",\n      \"categories\": [\n        \"corporate.earnings_and_guidance\"\n      ]\n    },\n    {\n      \"description\": \"The strategic plans and operational direction of these companies.\",\n      \"brief_quote\": \"strategy\",\n      \"categories\": [\n        \"corporate.strategy_and_operations\"\n      ]\n    }\n  ],\n  \"preferred_aspects\": []\n}",
+  "usage": {
+    "prompt_tokens": 3230,
+    "completion_tokens": 268,
+    "model_reported": "gemma4:12b"
+  },
+  "created": "2026-12-06T16:12:34+00:00"
+}

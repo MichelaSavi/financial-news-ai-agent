@@ -1,0 +1,51 @@
+rank,article_id,similarity,headline
+1,http://www.bloomberg.com/news/2008-01-19/european-stocks-decline-for-sixth-week-amid-slowdown-update1-.html,0.1400027077,European Stocks Decline for Sixth Week Amid Slowdown
+2,http://www.bloomberg.com/news/2010-04-26/polish-rate-setters-meet-predecessors-over-row-that-threatens-independence.html,0.1012493191,Polish Rate Setters Meet Predecessors Over Row That Threatens Independence
+3,http://www.bloomberg.com/news/2010-03-22/pimco-bets-on-asia-pacific-bonds-as-u-s-europe-risk-policy-mistake-.html,0.0922718756,"Pimco Bets on Asia-Pacific Bonds as U.S., Europe Risk `Policy Mistake'"
+4,http://www.bloomberg.com/news/2010-12-19/european-nations-violating-deficit-caps-may-faces-fines-up-to-0-5-of-gdp.html,0.0836078592,European Nations Violating Deficit Caps May Face Fines Up to 0.5% of GDP
+5,http://www.bloomberg.com/news/2009-12-14/tiger-woods-and-the-coming-decline-of-celebrity-endorsements.html,0.077380219,Tiger Woods and the Coming Decline of Celebrity Endorsements
+6,http://www.bloomberg.com/news/2010-06-23/brazil-s-bank-lending-rose-2-1-in-may-from-april-fastest-pace-since-july.html,0.0534662304,"Brazil Bank Lending Rose 2.1% in May From April, Fastest Pace Since July"
+7,http://www.bloomberg.com/news/2009-08-11/atrium-to-list-shares-in-amsterdam-vienna-this-month-update1-.html,0.0390735084,"Atrium to List Shares in Amsterdam, Vienna This Month"
+8,http://www.bloomberg.com/news/2012-09-03/slowing-polish-economy-may-force-tusk-to-ease-budget-cuts.html,0.0367087933,Slowing Polish Economy May Force Tusk to Ease Budget Cuts
+9,http://www.bloomberg.com/news/2007-05-03/scania-chief-considers-plant-in-russia-as-orders-rise-update3-.html,0.0,Scania Chief Considers Plant in Russia as Orders Rise
+10,http://www.bloomberg.com/news/2008-04-22/western-union-net-rises-7-2-on-india-china-sales-update3-.html,0.0,"Western Union Net Rises 7.2% on India, China Sales"
+11,http://www.bloomberg.com/news/2008-06-04/lockheed-boeing-brains-fizzle-in-humvee-heir-bid-update1-.html,0.0,"Lockheed, Boeing Brains Fizzle in Humvee-Heir Bid"
+12,http://www.bloomberg.com/news/2008-08-06/gemina-s-aeroporti-di-roma-unit-reports-first-half-loss.html,0.0,Gemina's Aeroporti di Roma Unit Reports First-Half Loss
+13,http://www.bloomberg.com/news/2008-09-12/theolia-says-it-s-comfortable-with-debt-financing-update1-.html,0.0,Theolia Says It's `Comfortable' With Debt-Financing
+14,http://www.bloomberg.com/news/2008-11-25/do-not-waste-this-crisis.html,0.0,Do Not Waste This Crisis
+15,http://www.bloomberg.com/news/2009-01-17/russian-gas-flows-to-europe-may-resume-jan-19-interfax-says.html,0.0,"Russian Gas Flows to Europe May Resume Jan. 19, Interfax Says"
+16,http://www.bloomberg.com/news/2009-01-26/corporate-ethics-isn-t-about-rules-it-s-about-honesty.html,0.0,Corporate Ethics Isn't About Rules; It's About Honesty
+17,http://www.bloomberg.com/news/2009-02-01/you-are-a-leader-really-.html,0.0,You Are a Leader (Really!)
+18,http://www.bloomberg.com/news/2009-04-16/three-elements-you-need-for-successful-creation-spaces.html,0.0,Three Elements You Need for Successful Creation Spaces
+19,http://www.bloomberg.com/news/2009-04-24/balkans-should-link-gas-grids-to-balance-supply-bulgaria-says.html,0.0,"Balkans Should Link Gas Grids to Balance Supply, Bulgaria Says"
+20,http://www.bloomberg.com/news/2009-05-04/how-governments-can-boost-consumption.html,0.0,How Governments Can Boost Consumption
+21,http://www.bloomberg.com/news/2009-05-12/4-tips-for-efficient-succession-planning.html,0.0,4 Tips for Efficient Succession Planning
+22,http://www.bloomberg.com/news/2009-05-26/buy-commodities-pay-off-debt-as-inflation-looms-john-f-wasik.html,0.0,"Buy Commodities, Pay Off Debt as Inflation Looms: John F. Wasik"
+23,http://www.bloomberg.com/news/2009-07-09/former-bdo-tax-partner-pleads-guilty-to-conspiracy-update1-.html,0.0,Former BDO Tax Partner Pleads Guilty to Conspiracy
+24,http://www.bloomberg.com/news/2009-07-13/why-warren-buffett-is-wrong-about-cap-and-trade-eric-pooley.html,0.0,Why Warren Buffett Is Wrong About Cap and Trade: Eric Pooley
+25,http://www.bloomberg.com/news/2009-09-08/why-the-hurt-locker-hurts.html,0.0,Why The Hurt Locker Hurts
+26,http://www.bloomberg.com/news/2009-09-09/tiger-woods-angelina-jolie-shouldn-t-set-bonuses-mark-gilbert.html,0.0,"Tiger Woods, Angelina Jolie Shouldn't Set Bonuses: Mark Gilbert"
+27,http://www.bloomberg.com/news/2009-09-15/rice-production-to-miss-forecast-on-india-drought-usda-says.html,0.0,"Rice Production to Miss Forecast on India Drought, USDA Says"
+28,http://www.bloomberg.com/news/2009-10-15/how-entrepreneurs-should-handle-succession.html,0.0,How Entrepreneurs Should Handle Succession
+29,http://www.bloomberg.com/news/2009-11-02/three-reasons-why-bruce-is-the-best-boss.html,0.0,Three Reasons Why Bruce is the Best Boss
+30,http://www.bloomberg.com/news/2009-11-29/gold-buyers-nip-at-ultimate-emotional-experience-david-pauly.html,0.0,Gold Buyers Nip at Ultimate Emotional Experience: David Pauly
+31,http://www.bloomberg.com/news/2010-01-22/credit-crisis-creates-lost-generation-david-g-blanchflower.html,0.0,Credit Crisis Creates Lost Generation: David G. Blanchflower
+32,http://www.bloomberg.com/news/2010-02-22/tiger-woods-101-grads-send-beautiful-woman-home-scott-soshnick.html,0.0,Tiger Woods 101 Grads Send Beautiful Woman Home: Scott Soshnick
+33,http://www.bloomberg.com/news/2010-06-23/volkswagen-said-to-shuffle-managers-at-porsche-bentley-brands-amid-merger.html,0.0,"Volkswagen Said to Shuffle Managers at Porsche, Bentley Brands Amid Merger"
+34,http://www.bloomberg.com/news/2010-07-25/bmw-daimler-lufthansa-volkswagen-may-be-active-german-equity-preview.html,0.0,"BMW, Daimler, Lufthansa, Volkswagen May Be Active: German Equity Preview"
+35,http://www.bloomberg.com/news/2010-08-02/hsbc-hires-chin-from-ing-as-senior-interest-rates-strategist-in-london.html,0.0,HSBC Hires Chin From ING as Senior Interest-Rates Strategist in London
+36,http://www.bloomberg.com/news/2010-08-02/rwanda-president-kagame-says-critics-of-country-s-democracy-can-go-hang-.html,0.0,Rwanda President Kagame Says Critics of Country's Democracy Can `Go Hang'
+37,http://www.bloomberg.com/news/2010-10-26/coffee-advances-to-13-year-high-in-n-y-on-latin-american-supply-concerns.html,0.0,Coffee Futures Jump to 13-Year High in N.Y. on Supply Concern
+38,http://www.bloomberg.com/news/2010-10-29/christie-s-halt-of-rail-tunnel-is-backed-by-new-jersey-voters-poll-shows.html,0.0,"Christie's Halt of Rail Tunnel Is Backed by New Jersey Voters, Poll Shows"
+39,http://www.bloomberg.com/news/2010-11-08/costco-s-swatch-sales-may-mean-devastating-court-limits-on-gray-market.html,0.0,Costco's Swatch Sales May Lead High Court to Limit Gray Market
+40,http://www.bloomberg.com/news/2010-11-21/capital-flight-to-double-as-lowest-yields-spur-foreign-m-a-russia-credit.html,0.0,Capital Flight to Double as Lowest Yields Spur Foreign M&A: Russia Credit
+41,http://www.bloomberg.com/news/2010-12-21/hog-futures-decline-as-holiday-meat-demand-dwindles-cattle-prices-advance.html,0.0,Cattle Prices Rise to Two-Week High as Beef Demand Gains; Hog Futures Drop
+42,http://www.bloomberg.com/news/2011-06-09/botswana-s-police-fire-tear-gas-at-striking-state-workers-in-gaborone.html,0.0,Botswana’s Police Fire Tear Gas at Striking State Workers in Gaborone
+43,http://www.bloomberg.com/news/2011-08-17/congolese-state-miner-sodimico-sells-stake-in-former-first-quantum-mines.html,0.0,Congolese State Miner Sodimico Sells a Stake in Former First Quantum Mines
+44,http://www.bloomberg.com/news/2011-11-30/taiwan-stocks-taiwan-fertilizer-tpk-holding-uni-president.html,0.0,"Taiwan Stocks: Oriental Union, Taiwan Fertilizer, Uni-President"
+45,http://www.bloomberg.com/news/2012-03-01/credit-suisse-u-s-stock-trading-head-desalvo-leaves-trading-desks-merge.html,0.0,"Credit Suisse U.S. Stock-Trading Head DeSalvo Leaves, Trading Desks Merge"
+46,http://www.bloomberg.com/news/2012-04-28/southampton-returns-to-premier-league-after-seven-year-absence.html,0.0,Southampton Returns to Premier League After Seven-Year Absence
+47,http://www.bloomberg.com/news/2012-05-13/revenue-miss-spurs-teva-discount-amid-tumble-correct-.html,0.0,Teva Revenue Miss Prompts Discount Amid Tumble
+48,http://www.bloomberg.com/news/2012-06-06/iran-accuses-iaea-of-spying-says-it-will-never-halt-enrichment.html,0.0,Iran Casts Nuclear Inspectors as Spies in Envoy’s Defiant Speech
+49,http://www.bloomberg.com/news/2012-12-15/conn-state-police-says-victims-have-been-positively-identified.html,0.0,Conn. State Police Says Victims Have Been Positively Identified
+50,http://www.bloomberg.com/news/2013-01-09/vix-ends-six-day-drop-rebounding-from-lowest-since-07.html,0.0,"VIX Ends Six-Day Drop, Rebounding From Lowest Since ’07"

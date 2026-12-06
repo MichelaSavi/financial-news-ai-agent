@@ -1,0 +1,41 @@
+{
+  "status": "stopped",
+  "message": "the brief's period (2015-03-01 to 2015-03-31) does not overlap the dataset's dates (2012-09-01 to 2012-09-30)",
+  "finished": "2026-12-06T20:12:39+00:00",
+  "seconds": 5.6,
+  "settings": {
+    "dataset": "/root/my-analysis/data/derived/test_datasets/bloomberg_2012_09.parquet",
+    "brief_file": "/root/my-analysis/data/derived/test_datasets/briefs/cee_march_2015.txt",
+    "text_col": "Article",
+    "max_candidates": 60,
+    "max_hours": 2.0,
+    "top_k": 6,
+    "model": "gemma4:12b",
+    "api": "ollama",
+    "num_ctx": "8192",
+    "think": "false",
+    "temperature": 0,
+    "seed": 42
+  },
+  "dataset_rows": "9016 (0 duplicates removed), 2012-09-01 to 2012-09-30",
+  "period": "2015-03-01 to 2015-03-31 (from: \"March 2015\")",
+  "steps": [
+    {
+      "step": "1 schema check and cleaning",
+      "status": "ok",
+      "detail": "exit code 0",
+      "seconds": 0.2
+    },
+    {
+      "step": "2 period of the brief",
+      "status": "ok",
+      "detail": "2015-03-01 to 2015-03-31 (from: \"March 2015\")",
+      "seconds": 5.4
+    }
+  ],
+  "intermediate_data": "/root/my-analysis/data/derived/test_runs/work/test_c_outside",
+  "files": [
+    "brief.txt",
+    "dataset_profile.json"
+  ]
+}

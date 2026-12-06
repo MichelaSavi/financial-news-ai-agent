@@ -1,0 +1,11 @@
+{
+  "fingerprint": "00a9677cf9b71f82d869304c421262924d0c2587925a1d32a4670eb008740d26",
+  "period": {
+    "start": "2015-03-01",
+    "end": "2015-03-31",
+    "quote": "March 2015",
+    "interpretation": "March 2015"
+  },
+  "error": "",
+  "raw_output": "{\n  \"has_period\": true,\n  \"start\": \"2015-03-01\",\n  \"end\": \"2015-03-31\",\n  \"quote\": \"March 2015\",\n  \"interpretation\": \"March 2015\"\n}"
+}

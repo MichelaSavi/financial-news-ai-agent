@@ -1,0 +1,11 @@
+{
+  "fingerprint": "c577bfa171ab17bde8d6a16cd94f718a81cb7e8e167376929e649803396dd0c3",
+  "period": {
+    "start": "2012-09-01",
+    "end": "2012-09-07",
+    "quote": "the first week of September 2012",
+    "interpretation": "2012-09-01 to 2012-09-07"
+  },
+  "error": "",
+  "raw_output": "{\n  \"has_period\": true,\n  \"start\": \"2012-09-01\",\n  \"end\": \"2012-09-07\",\n  \"quote\": \"the first week of September 2012\",\n  \"interpretation\": \"2012-09-01 to 2012-09-07\"\n}"
+}

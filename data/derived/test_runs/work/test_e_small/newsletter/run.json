@@ -1,0 +1,21 @@
+{
+  "finished": "2026-12-06T20:44:40+00:00",
+  "status": "ok",
+  "counts": {
+    "top6": 6,
+    "excluded_by_extractor": 0,
+    "extracted": 6,
+    "used": 6,
+    "dropped": []
+  },
+  "flagged_sentences": 2,
+  "problems": [],
+  "model": "gemma4:12b",
+  "params": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "think": false
+  },
+  "prompt_sha256": "7d3748d3fd85b3b0dbf3cd324163fd049a114f51681fcf16bb055aa2643eff41"
+}
